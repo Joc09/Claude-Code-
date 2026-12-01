@@ -18,11 +18,11 @@ Sin precio, sin «compra ahora», sin mencionar ciudades. No promete grados ni c
 ## RECETA CR01
 ```
 RECETA CR01
-Producto: Ventilador humidificador portátil (BG2 Online)
+Producto: Ventilador humidificador portátil 
 Cliente ideal: personas en clima caliente que duermen mal por el calor (sin mencionar ciudad)
 Dolor / resultado: el calor no te deja dormir y el abanico solo bota fogaje → brisa fresca con bruma de agua
 Gancho: ¿El calor no te deja dormir? + gancho visual del termómetro al rojo
-Estilo: animación 3D (Blender), noche cálida naranja → fresca azul; Inter Black con contorno negro; acento cian #5BCEEE + negro + blanco; logo BG2 arriba a la izquierda
+Estilo: animación 3D (Blender), noche cálida naranja → fresca azul; Inter Black con contorno negro; acento cian #5BCEEE + negro + blanco; sin logo
 CTA: ¿Es tu primera compra? Tienes un descuento especial · Disponible solo hasta hoy · Toca la pantalla y descúbrelo
 Base: final/BASE_9x16.mp4
 ```

@@ -190,7 +190,7 @@ def cuadro(f, textos=True):
             if f > b - 3 and b != 80: ti.putalpha(ti.getchannel("A").point(lambda v: int(v * sal)))
             base.alpha_composite(ti, ((W - ti.width) // 2, int(yc - ti.height / 2)))
     if f >= 216: base.alpha_composite(tarjeta_cta(f))
-    base.alpha_composite(LOGO, (36, 250))
+    pass  # sin logo (pedido del usuario)
     return base.convert("RGB")
 
 if __name__ == "__main__":
