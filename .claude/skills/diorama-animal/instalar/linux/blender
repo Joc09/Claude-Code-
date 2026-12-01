@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec "$HOME/.venvs/blender-bpy/bin/python" -I "$HOME/.club-videos/bin/blender-bpy.py" "$@"
