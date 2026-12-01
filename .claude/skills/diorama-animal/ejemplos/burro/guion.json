@@ -1,0 +1,262 @@
+{
+ "titulo": "Lo que nadie te dice del burro",
+ "escena": "burro",
+ "tope_caracteres": 1400,
+ "lineas": [
+  {
+   "texto": "Llamarle burro a alguien es decirle terco, tonto, flojo y orejón.",
+   "tts": "[playful] Llamarle burro a alguien es decirle terco, tonto, flojo y orejón."
+  },
+  {
+   "texto": "Pero casi nada de eso es cierto.",
+   "tts": "[firm] Pero casi nada de eso es cierto."
+  },
+  {
+   "texto": "¿Terco? Si algo lo asusta, un caballo huye. El burro se frena, se queda quieto y revisa qué pasa. Parece que no quiere avanzar, pero en realidad está pensando.",
+   "tts": "[curious] ¿Terco? Si algo lo asusta, un caballo huye. El burro se frena, se queda quieto y revisa qué pasa. Parece que no quiere avanzar, [firm] pero en realidad está pensando."
+  },
+  {
+   "texto": "¿Tonto? En una prueba escondieron comida tras una barrera con un hueco. Después movieron el hueco. Caballos y perros se atoraron. Al burro le costó menos dar con el camino nuevo. Para los investigadores, fue más flexible que los dos.",
+   "tts": "[curious] ¿Tonto? En una prueba escondieron comida tras una barrera con un hueco. Después movieron el hueco. Caballos y perros se atoraron. Al burro le costó menos dar con el camino nuevo. Para los investigadores, fue más flexible que los dos."
+  },
+  {
+   "texto": "¿Flojo? En muchos ranchos lo usan de guardián de ovejas, y ahuyenta zorros y perros salvajes.",
+   "tts": "[curious] ¿Flojo? En muchos ranchos lo usan de guardián de ovejas, y ahuyenta zorros y perros salvajes."
+  },
+  {
+   "texto": "Además, se reporta que aguanta perder entre veinte y treinta por ciento de su peso en agua y se recupera pronto.",
+   "tts": "Además, se reporta que aguanta perder entre veinte y treinta por ciento de su peso en agua y se recupera pronto."
+  },
+  {
+   "texto": "¿Orejón? Ahí sí tienen razón. Pero esas orejas le sirven para regular su temperatura, y su rebuzno se escucha hasta a tres kilómetros.",
+   "tts": "[playful] ¿Orejón? Ahí sí tienen razón. Pero esas orejas le sirven para regular su temperatura, y su rebuzno se escucha hasta a tres kilómetros."
+  },
+  {
+   "texto": "Terco: falso. Tonto: falso. Flojo: falso. Orejón: cierto.",
+   "tts": "[firm] Terco: falso. Tonto: falso. Flojo: falso. Orejón: cierto."
+  },
+  {
+   "texto": "Así que si alguien te dice burro, tómalo como un halago.",
+   "tts": "[playful] Así que si alguien te dice burro, tómalo como un halago."
+  }
+ ],
+ "eventos": {
+  "terco0": "1:terco",
+  "tonto0": "1:tonto",
+  "flojo0": "1:flojo",
+  "orejon0": "1:orejon",
+  "casi": "2:casi",
+  "terco": "3:terco",
+  "algo": "3:algo",
+  "asusta": "3:asusta",
+  "corre": "3:huye",
+  "quieto": "3:quieto",
+  "revisa": "3:revisa",
+  "por_eso": "3:parece",
+  "no_se": "3:pero",
+  "tonto": "4:tonto",
+  "pusieron": "4:escondieron",
+  "luego": "4:despues",
+  "cambiaron": "4:movieron",
+  "atorados": "4:atoraron",
+  "al_burro": "4:al",
+  "los_inv": "4:para",
+  "flojo": "5:flojo",
+  "cuidar": "5:guardian",
+  "espanta": "5:ahuyenta",
+  "agua0": "6:^",
+  "orejon": "7:orejon",
+  "orejas": "7:orejas",
+  "temperatura": "7:temperatura",
+  "rebuzno": "7:rebuzno",
+  "tres": "7:tres",
+  "cierre": "8:^",
+  "asi": "9:^",
+  "gracias": "9:halago"
+ },
+ "textos": [
+  [
+   "1:burro",
+   "BURRO"
+  ],
+  [
+   "1:terco",
+   "TERCO"
+  ],
+  [
+   "1:tonto",
+   "TONTO"
+  ],
+  [
+   "1:flojo",
+   "FLOJO"
+  ],
+  [
+   "1:orejon",
+   "OREJÓN"
+  ],
+  [
+   "2:cierto",
+   "¿CIERTO?"
+  ],
+  [
+   "3:terco",
+   "¿TERCO?"
+  ],
+  [
+   "3:queda",
+   "SE QUEDA QUIETO"
+  ],
+  [
+   "3:revisa",
+   "REVISA QUÉ PASA"
+  ],
+  [
+   "3:pero",
+   "ESTÁ PENSANDO"
+  ],
+  [
+   "4:tonto",
+   "¿TONTO?"
+  ],
+  [
+   "4:barrera",
+   "UNA BARRERA"
+  ],
+  [
+   "4:movieron",
+   "OTRO HUECO"
+  ],
+  [
+   "4:atoraron",
+   "ATORADOS"
+  ],
+  [
+   "4:camino",
+   "CAMINO NUEVO"
+  ],
+  [
+   "4:para",
+   ""
+  ],
+  [
+   "5:flojo",
+   "¿FLOJO?"
+  ],
+  [
+   "5:guardian",
+   "CUIDA OVEJAS"
+  ],
+  [
+   "5:ahuyenta",
+   "AHUYENTA ZORROS"
+  ],
+  [
+   "6:^",
+   "¿Y LA SED?"
+  ],
+  [
+   "6:veinte",
+   ""
+  ],
+  [
+   "7:orejon",
+   "¿OREJÓN?"
+  ],
+  [
+   "7:ahi",
+   "ESO SÍ"
+  ],
+  [
+   "7:temperatura",
+   ""
+  ],
+  [
+   "7:rebuzno",
+   "REBUZNO"
+  ],
+  [
+   "8:^",
+   ""
+  ],
+  [
+   "9:halago",
+   "¡UN HALAGO!"
+  ]
+ ],
+ "tarjetas": [
+  {
+   "de": "3:revisa",
+   "a": "3:pero",
+   "icono": "ojo",
+   "titulo": "¿ES PELIGROSO?"
+  },
+  {
+   "de": "4:para",
+   "a": "5:flojo",
+   "titulo": "MÁS FLEXIBLE",
+   "filas": [
+    [
+     "BURRO",
+     "encontró la ruta",
+     1
+    ],
+    [
+     "CABALLO",
+     "atorado",
+     0
+    ],
+    [
+     "PERRO",
+     "atorado",
+     0
+    ]
+   ]
+  },
+  {
+   "de": "6:veinte",
+   "a": "7:orejon",
+   "icono": "gota",
+   "grande": "20–30 %",
+   "chico": "de su peso en agua"
+  },
+  {
+   "de": "7:regular",
+   "a": "7:rebuzno",
+   "icono": "termometro",
+   "grande": "REGULAN",
+   "chico": "LA TEMPERATURA"
+  },
+  {
+   "de": "7:tres",
+   "a": "8:^",
+   "grande": "3 KM"
+  }
+ ],
+ "checklist": {
+  "items": [
+   [
+    "8:terco",
+    "TERCO",
+    0
+   ],
+   [
+    "8:tonto",
+    "TONTO",
+    0
+   ],
+   [
+    "8:flojo",
+    "FLOJO",
+    0
+   ],
+   [
+    "8:orejon",
+    "OREJÓN",
+    1
+   ]
+  ],
+  "fin": "9:^"
+ },
+ "descripcion_fuentes": "Datos: comportamiento de alerta del burro frente a la huida del caballo (literatura de bienestar equino); prueba de desvío con barrera (estudio comparativo de cognición en burros, caballos y perros); burros guardianes de ganado; tolerancia a la deshidratación del burro. Verifica cada dato y cita la fuente en descripcion.md."
+}
