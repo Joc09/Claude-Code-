@@ -1,0 +1,161 @@
+{
+ "titulo": "Mini enfriador · noches sin dormir",
+ "escena": "ventilador",
+ "tope_caracteres": 900,
+ "lineas": [
+  {
+   "texto": "¿Otra vez son las tres de la mañana y no puedes dormir por el calor?",
+   "tts": "[curious] ¿Otra vez son las tres de la mañana y no puedes dormir por el calor?"
+  },
+  {
+   "texto": "Te volteas, sudas, y hasta la almohada quema.",
+   "tts": "Te volteas, sudas, y hasta la almohada quema."
+  },
+  {
+   "texto": "Ponle agua o hielo a este mini enfriador y siente una brisa fresca directo a tu cama.",
+   "tts": "[warm] Ponle agua o hielo a este mini enfriador y siente una brisa fresca directo a tu cama."
+  },
+  {
+   "texto": "Tiene tres velocidades, luz de noche de colores y cabe en tu mesita.",
+   "tts": "Tiene tres velocidades, luz de noche de colores y cabe en tu mesita."
+  },
+  {
+   "texto": "Si es tu primer pedido, tienes un descuento especial. Toca la pantalla para descubrirlo. Solo hasta hoy.",
+   "tts": "[firm] Si es tu primer pedido, tienes un descuento especial. Toca la pantalla para descubrirlo. Solo hasta hoy."
+  }
+ ],
+ "eventos": {
+  "calor": "1:calor",
+  "volteas": "2:volteas",
+  "sudas": "2:sudas",
+  "almohada": "2:almohada",
+  "agua": "3:ponle",
+  "hielo": "3:hielo",
+  "mini": "3:mini",
+  "brisa": "3:siente",
+  "cama": "3:cama",
+  "vel": "4:tres",
+  "luz": "4:luz",
+  "cabe": "4:cabe",
+  "cta": "5:^",
+  "toca": "5:toca",
+  "hoy": "5:solo"
+ },
+ "textos": [
+  [
+   "1:tres",
+   "3:00 A. M."
+  ],
+  [
+   "1:calor",
+   "¡QUÉ CALOR!"
+  ],
+  [
+   "2:volteas",
+   "TE VOLTEAS"
+  ],
+  [
+   "2:sudas",
+   "SUDAS"
+  ],
+  [
+   "2:almohada",
+   "¡LA ALMOHADA QUEMA!"
+  ],
+  [
+   "3:agua",
+   "AGUA O HIELO"
+  ],
+  [
+   "3:mini",
+   "MINI ENFRIADOR"
+  ],
+  [
+   "3:brisa",
+   "BRISA FRESCA"
+  ],
+  [
+   "4:tres",
+   ""
+  ],
+  [
+   "4:luz",
+   "LUZ DE NOCHE"
+  ],
+  [
+   "4:cabe",
+   "CABE EN TU MESITA"
+  ],
+  [
+   "5:primer",
+   "¿PRIMER PEDIDO?"
+  ],
+  [
+   "5:toca",
+   ""
+  ],
+  [
+   "5:solo",
+   "¡SOLO HASTA HOY!"
+  ]
+ ],
+ "tarjetas": [
+  {
+   "de": "4:tres",
+   "a": "4:luz",
+   "grande": "3",
+   "chico": "VELOCIDADES"
+  },
+  {
+   "de": "5:descuento",
+   "a": "5:toca",
+   "icono": "regalo",
+   "grande": "DESCUENTO",
+   "chico": "ESPECIAL"
+  },
+  {
+   "de": "5:toca",
+   "a": "5:solo",
+   "icono": "toque",
+   "grande": "TOCA",
+   "chico": "y descúbrelo"
+  }
+ ],
+ "sfx": [
+  [
+   "1:calor-4f",
+   "tic",
+   0.35
+  ],
+  [
+   "3:ponle-6f",
+   "whoosh",
+   0.45
+  ],
+  [
+   "evento:agua+9f",
+   "golpe",
+   0.35
+  ],
+  [
+   "3:siente-5f",
+   "destello",
+   0.4
+  ],
+  [
+   "4:tres-3f",
+   "tecla",
+   0.4
+  ],
+  [
+   "4:luz-4f",
+   "destello",
+   0.35
+  ],
+  [
+   "5:toca-4f",
+   "ding",
+   0.4
+  ]
+ ]
+}

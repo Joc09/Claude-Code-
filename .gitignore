@@ -1,0 +1,5 @@
+videos/*/capas/
+videos/*/revision/
+videos/*/audio/
+videos/*/voz-seca.wav
+__pycache__/
