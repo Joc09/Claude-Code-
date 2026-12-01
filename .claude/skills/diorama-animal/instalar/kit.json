@@ -1,0 +1,35 @@
+{
+ "slug": "diorama-animal",
+ "nombre": "Diorama animal 3D",
+ "version": "2026-11-26b",
+ "python": "3.12",
+ "blender": true,
+ "playwright": false,
+ "voz": "eleven",
+ "voces": 1,
+ "whisper": true,
+ "prueba": {
+  "copia": "ejemplos/burro",
+  "comandos": [
+   [
+    "motor/variantes/burro/motor.py",
+    "{P}",
+    "capas",
+    "--escala",
+    ".5",
+    "--samples",
+    "6",
+    "--frames",
+    "30,600"
+   ],
+   [
+    "motor/variantes/burro/motor.py",
+    "{P}",
+    "prueba",
+    "1",
+    "20"
+   ]
+  ],
+  "sale": "revision/prueba.jpg"
+ }
+}
