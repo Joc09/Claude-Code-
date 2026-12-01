@@ -1,2 +1,6 @@
 .claude/skills/*/.env
 __pycache__/
+anuncios/*/capas/
+anuncios/*/t/
+anuncios/*/prueba/
+anuncios/*/revision.jpg
