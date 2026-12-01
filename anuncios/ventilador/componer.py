@@ -135,7 +135,7 @@ def bruma(f, fan):
     out = nube.filter(ImageFilter.GaussianBlur(28)); out.alpha_composite(capa.filter(ImageFilter.GaussianBlur(2)))
     return out
 
-def fogaje(f, src, dst):
+def fogaje(f, src, dst, amp=1.0):
     """Ondas de aire caliente del abanico viejo hacia la cara."""
     capa = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(capa)
     if not src or not dst: return capa
@@ -146,7 +146,7 @@ def fogaje(f, src, dst):
         pts = []
         for i in range(40):
             u = i / 39
-            w = math.sin(u * 14 - f * 0.45 + k) * (10 + 26 * u)
+            w = math.sin(u * (14 if amp == 1 else 8) - f * 0.45 + k) * (10 + 26 * u) * amp
             pts.append((sx + dx * u + nx * (off * (0.4 + u) + w), sy + dy * u + ny * (off * (0.4 + u) + w)))
         fase = ((f * 0.03 + k * 0.13) % 1)
         n0 = int(fase * 26); seg = pts[n0:n0 + 18]
@@ -167,10 +167,9 @@ def cuadro(f, textos=True):
     m = META.get(str(f), {})
     if f < 28:   # gancho visual: pulso rojo de calor + destello inicial
         base.alpha_composite(vineta((200, 30, 0), 0.55 + 0.35 * abs(math.sin(f * 0.35))))
-        if f < 4: base.alpha_composite(Image.new("RGBA", (W, H), (255, 120, 40, int(170 * (1 - f / 4)))))
     elif f < 126:
         base.alpha_composite(vineta((150, 40, 0), 0.45))
-        base.alpha_composite(fogaje(f, m.get("viejo"), m.get("cara")))
+        base.alpha_composite(fogaje(f, m.get("viejo") if f < 81 else [-0.15, 0.2], m.get("cara"), 1.0 if f < 81 else 3.0))
     else:
         if f < 140:  # destello fresco al encender
             k = 1 - abs(f - 130) / 10
@@ -184,7 +183,7 @@ def cuadro(f, textos=True):
     # textos de arriba
     for i, (a, b, _, _, yc) in enumerate(TEXTOS):
         if a <= f <= b:
-            im = img_texto(i); k = salto((f - a) / 7)
+            im = img_texto(i); k = 1.0 if a == 0 else salto((f - a) / 7)
             esc = 0.6 + 0.4 * k
             ti = im.resize((max(1, int(im.width * esc)), max(1, int(im.height * esc))), Image.LANCZOS)
             sal = suave((b - f) / 3) if b < 215 or i < 3 else 1
