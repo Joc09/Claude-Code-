@@ -1,0 +1,122 @@
+{
+ "video": "/home/user/Claude-Code-/videos/ventilador-noche/final/ventilador-noche.mp4",
+ "duracion_s": 22.47,
+ "nivel": {
+  "lufs": -14.0,
+  "dbtp": -2.5,
+  "ok": true
+ },
+ "zona_segura": {
+  "pct_muestras": {
+   "derecha": 0.0
+  },
+  "tramo_s": {
+   "derecha": 0.0
+  },
+  "ok": true
+ },
+ "contenido": {
+  "hallazgos": [],
+  "ok": true
+ },
+ "voz_cuadro_0": {
+  "onset_s": 0.0069,
+  "pico_cuadro0_db": -8.4,
+  "primera_palabra_s": 0.0,
+  "video_cuadro0_rms_db": -13.3,
+  "ok": true
+ },
+ "pausas": {
+  "pausa_max_s": 0.455,
+  "hueco_entre_marcas_s": 0.506,
+  "fin_voz_s": 21.98,
+  "cierre_s": 0.485,
+  "ok": true
+ },
+ "palabras_completas": {
+  "n": 7,
+  "peor": {
+   "w": "descubrirlo.",
+   "t": 20.83,
+   "caida_db": 19.0,
+   "desde_db": -11.4
+  },
+  "malas": [],
+  "detalle": [
+   {
+    "w": "calor?",
+    "t": 3.365,
+    "caida_db": 15.1,
+    "desde_db": -35.7
+   },
+   {
+    "w": "quema.",
+    "t": 6.895,
+    "caida_db": 12.9,
+    "desde_db": -38.0
+   },
+   {
+    "w": "cama.",
+    "t": 12.01,
+    "caida_db": 18.3,
+    "desde_db": -19.2
+   },
+   {
+    "w": "mesita.",
+    "t": 16.179,
+    "caida_db": 13.9,
+    "desde_db": -29.0
+   },
+   {
+    "w": "especial.",
+    "t": 19.31,
+    "caida_db": 9.4,
+    "desde_db": -36.4
+   },
+   {
+    "w": "descubrirlo.",
+    "t": 20.83,
+    "caida_db": 19.0,
+    "desde_db": -11.4
+   },
+   {
+    "w": "hoy.",
+    "t": 21.962,
+    "caida_db": 16.4,
+    "desde_db": -32.2
+   }
+  ],
+  "ok": true
+ },
+ "literal_final": {
+  "ok": true,
+  "fallas": [],
+  "motivos": [],
+  "aceptadas": [
+   [
+    [
+     "¿Otra"
+    ],
+    [
+     "¿Otra"
+    ],
+    "marca de 0.66 s pero 0.26 s de voz continua: es la pausa, no una vocal alargada"
+   ],
+   [
+    [
+     "¿Otra"
+    ],
+    [
+     "¿Otra"
+    ],
+    "marca de 0.66 s pero 0.26 s de voz continua: es la pausa, no una vocal alargada"
+   ]
+  ]
+ },
+ "transitorios": {
+  "n": 0,
+  "t": [],
+  "ok": true
+ },
+ "ok": true
+}

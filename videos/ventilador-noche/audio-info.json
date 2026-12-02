@@ -1,0 +1,29 @@
+{
+ "voz_lufs": -13.0,
+ "efectos": 21,
+ "efectos_lista": [
+  "1.00 pop",
+  "2.83 tic",
+  "3.00 pop",
+  "3.93 pop",
+  "4.87 pop",
+  "5.97 pop",
+  "7.17 whoosh",
+  "7.67 pop",
+  "8.67 pop",
+  "9.37 destello",
+  "10.10 pop",
+  "12.63 tecla",
+  "12.77 pop",
+  "13.70 destello",
+  "13.87 pop",
+  "15.33 pop",
+  "16.97 pop",
+  "18.17 pop",
+  "19.23 ding",
+  "19.40 pop",
+  "21.17 pop"
+ ],
+ "lufs": -14.0,
+ "dbtp": -2.5
+}

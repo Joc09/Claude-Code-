@@ -1,0 +1,8 @@
+file '/home/user/Claude-Code-/videos/ventilador-noche/.render/t000.mp4'
+file '/home/user/Claude-Code-/videos/ventilador-noche/.render/t001.mp4'
+file '/home/user/Claude-Code-/videos/ventilador-noche/.render/t002.mp4'
+file '/home/user/Claude-Code-/videos/ventilador-noche/.render/t003.mp4'
+file '/home/user/Claude-Code-/videos/ventilador-noche/.render/t004.mp4'
+file '/home/user/Claude-Code-/videos/ventilador-noche/.render/t005.mp4'
+file '/home/user/Claude-Code-/videos/ventilador-noche/.render/t006.mp4'
+file '/home/user/Claude-Code-/videos/ventilador-noche/.render/t007.mp4'
