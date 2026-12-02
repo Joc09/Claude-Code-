@@ -147,9 +147,10 @@ def capa_titulos(t):
             k4 = back((t - 25.2) / 0.3)
             s4 = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d4 = ImageDraw.Draw(s4)
             # sello rojo «solo hasta hoy», girado
-            sello = Image.new("RGBA", (620, 170), (0, 0, 0, 0)); ds = ImageDraw.Draw(sello)
-            ds.rounded_rectangle((8, 8, 612, 162), radius=26, fill=(225, 30, 45, 255), outline=(255, 255, 255, 255), width=7)
-            ds.text((310, 86), "SOLO HASTA HOY", font=font(66), fill=BLANCO, anchor="mm")
+            fs = font(66); tw = int(fs.getlength("SOLO HASTA HOY")); sw = tw + 110
+            sello = Image.new("RGBA", (sw, 170), (0, 0, 0, 0)); ds = ImageDraw.Draw(sello)
+            ds.rounded_rectangle((8, 8, sw - 8, 162), radius=26, fill=(225, 30, 45, 255), outline=(255, 255, 255, 255), width=7)
+            ds.text((sw // 2, 86), "SOLO HASTA HOY", font=fs, fill=BLANCO, anchor="mm")
             sello = sello.rotate(-5, resample=Image.BICUBIC, expand=True)
             s4.paste(sello, (int(W / 2 - sello.width / 2), int(1480 - sello.height / 2)), sello)
             capas.append(escala_capa(s4, 1.0 + 0.6 * (1 - k4), W / 2, 1480))
