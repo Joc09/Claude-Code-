@@ -298,12 +298,7 @@ def video():
         pr.stdin.write(cuadro(n).tobytes())
         if n % 60 == 0: print("compuesto", n, flush=True)
     pr.stdin.close(); pr.wait()
-    # base sin textos no aplica (3D propio); versión 4:5 con fondo difuminado
-    v45 = os.path.join(out, "CR02_2pm-sin-siesta_4x5.mp4")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", v916, "-filter_complex",
-                    "[0:v]scale=1080:1920,crop=1080:1350,boxblur=30:3,eq=brightness=-0.12[bg];[0:v]scale=-2:1350[fg];[bg][fg]overlay=(W-w)/2:0",
-                    "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", v45], check=True)
-    print("LISTO", v916, v45)
+    print("LISTO", v916)
 
 if __name__ == "__main__":
     if sys.argv[1] == "prueba":

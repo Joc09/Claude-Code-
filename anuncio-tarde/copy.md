@@ -3,6 +3,7 @@
 **Texto principal (≤125):** ¿El calor de la tarde no te deja descansar? Aire fresco con agua y bruma suave junto a tu cama. ☀️
 **Título (≤40):** Por fin, siestas frescas
 **Botón sugerido en Meta:** Más información (no usar «Comprar ahora»)
+**Formato:** solo vertical 9:16
 **Cuándo mostrarlo:** programar el anuncio para mediodía y tarde (11 a. m. – 5 p. m.)
 
 RECETA CR02
