@@ -1,0 +1,8 @@
+file '/home/user/Claude-Code-/videos/ventilador-siesta/.render/t000.mp4'
+file '/home/user/Claude-Code-/videos/ventilador-siesta/.render/t001.mp4'
+file '/home/user/Claude-Code-/videos/ventilador-siesta/.render/t002.mp4'
+file '/home/user/Claude-Code-/videos/ventilador-siesta/.render/t003.mp4'
+file '/home/user/Claude-Code-/videos/ventilador-siesta/.render/t004.mp4'
+file '/home/user/Claude-Code-/videos/ventilador-siesta/.render/t005.mp4'
+file '/home/user/Claude-Code-/videos/ventilador-siesta/.render/t006.mp4'
+file '/home/user/Claude-Code-/videos/ventilador-siesta/.render/t007.mp4'

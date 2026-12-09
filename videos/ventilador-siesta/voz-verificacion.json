@@ -1,6 +1,6 @@
 {
  "ok": true,
- "sha1": "f4051d6115fdc96e81f27a3dcb9f87bf7559356d",
+ "sha1": "c40d2ad79a34626c693e66e932e9cf8dc334f06b",
  "modelo": "eleven_v4",
  "literal": "¿Es la una de la tarde? ¿Quieres una siesta y el calor no te deja? Te abanicas, sudas y el sofá parece un horno. Ponle agua o hielo a este mini enfriador y siente una brisa fresca directo a tu sofá. Tiene tres velocidades, luz de colores y cabe en cualquier mesita. Si es tu primer pedido, tienes un descuento especial. Toca la pantalla para descubrirlo. Solo hasta hoy.",
  "fallas": [],
@@ -30,7 +30,7 @@
    "¿Es",
    0.0,
    0.58,
-   0.93
+   0.94
   ],
   [
    "la",
@@ -42,7 +42,7 @@
    "una",
    0.74,
    0.16,
-   0.84
+   0.82
   ],
   [
    "de",
@@ -107,13 +107,13 @@
   [
    "te",
    3.5,
-   0.16,
+   0.14,
    1.0
   ],
   [
    "deja?",
-   3.66,
-   0.28,
+   3.64,
+   0.3,
    1.0
   ],
   [
@@ -209,13 +209,13 @@
   [
    "mini",
    9.4,
-   0.32,
+   0.3,
    1.0
   ],
   [
    "enfriador",
-   9.72,
-   0.52,
+   9.7,
+   0.54,
    0.99
   ],
   [
@@ -323,13 +323,13 @@
   [
    "en",
    15.96,
-   0.18,
+   0.16,
    1.0
   ],
   [
    "cualquier",
-   16.14,
-   0.44,
+   16.12,
+   0.46,
    1.0
   ],
   [
@@ -402,7 +402,7 @@
    "la",
    20.6,
    0.12,
-   0.97
+   0.96
   ],
   [
    "pantalla",
