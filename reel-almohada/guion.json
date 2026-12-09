@@ -1,0 +1,139 @@
+{
+ "titulo": "Pareja colombiana: hasta la almohada hierve",
+ "escena": "almohada",
+ "estilo": "historia",
+ "modo": "lineas",
+ "pausa_s": 0.03,
+ "tope_caracteres": 1300,
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "¡Ay, no! ¡Hasta la almohada está hirviendo!",
+   "tts": "[exasperated] ¡Ay, no! ¡Hasta la almohada está hirviendo!"
+  },
+  {
+   "who": "C",
+   "texto": "Mija, ¿otra vez sin poder dormir?",
+   "tts": "[sleepy] Mija, ¿otra vez sin poder dormir?"
+  },
+  {
+   "who": "D",
+   "texto": "¿Y cómo? Estoy sudando la gota gorda.",
+   "tts": "[tired] ¿Y cómo? Estoy sudando la gota gorda."
+  },
+  {
+   "who": "C",
+   "texto": "¿Y si abro la ventana?",
+   "tts": "[softly] ¿Y si abro la ventana?"
+  },
+  {
+   "who": "D",
+   "texto": "¿Para qué? Si igual no ventila. Y ese ventilador solo tira aire caliente.",
+   "tts": "[annoyed] ¿Para qué? Si igual no ventila. Y ese ventilador solo tira aire caliente."
+  },
+  {
+   "who": "C",
+   "texto": "Espere, mi amor, tengo la solución. Le echa agua fría y unos cubitos de hielo... ¡y sale un vientico bien rico!",
+   "tts": "[warm] Espere, mi amor, tengo la solución. [excited] Le echa agua fría y unos cubitos de hielo... ¡y sale un vientico bien rico!"
+  },
+  {
+   "who": "D",
+   "texto": "Uy, qué delicia... ¡esto sí es otra cosa!",
+   "tts": "[relieved] Uy, qué delicia... ¡esto sí es otra cosa!"
+  },
+  {
+   "who": "C",
+   "texto": "¿Sí ve? Ahora sí, a dormir.",
+   "tts": "[softly] ¿Sí ve? Ahora sí, a dormir."
+  },
+  {
+   "who": "D",
+   "texto": "Bendito sea... buenas noches, mi amor.",
+   "tts": "[sleepy] Bendito sea... buenas noches, mi amor."
+  },
+  {
+   "who": "C",
+   "texto": "¿Usted también suda la gota gorda? Pídalo ya en nuestra web haciendo clic en pantalla.",
+   "tts": "[whispers] ¿Usted también suda la gota gorda? Pídalo ya en nuestra web haciendo clic en pantalla."
+  }
+ ],
+ "eventos": {
+  "l2": "2:^",
+  "l3": "3:^",
+  "l4": "4:^",
+  "l5": "5:^",
+  "ventilador": "5:ventilador",
+  "l6": "6:^",
+  "solucion": "6:solución",
+  "agua": "6:agua",
+  "hielo": "6:hielo",
+  "vientico": "6:vientico",
+  "l7": "7:^",
+  "l8": "8:^",
+  "l9": "9:^",
+  "l10": "10:^",
+  "clic": "10:clic"
+ },
+ "textos": [
+  [
+   "1:^",
+   "3:07 A. M."
+  ],
+  [
+   "2:^",
+   ""
+  ],
+  [
+   "5:ventilador",
+   "SOLO MUEVE AIRE CALIENTE"
+  ],
+  [
+   "6:^",
+   ""
+  ],
+  [
+   "6:agua",
+   "AGUA FRÍA + HIELO"
+  ],
+  [
+   "7:^",
+   ""
+  ]
+ ],
+ "cta": {
+  "desde": "10:Pídalo",
+  "texto": "PÍDELO EN NUESTRA WEB",
+  "tap": "10:clic"
+ },
+ "sfx": [
+  [
+   "1:^+14f",
+   "chisporroteo",
+   0.8
+  ],
+  [
+   "6:solución",
+   "destello",
+   0.35
+  ],
+  [
+   "6:hielo",
+   "clinc",
+   0.6
+  ],
+  [
+   "10:Pídalo",
+   "pop",
+   0.5
+  ],
+  [
+   "10:clic",
+   "tap",
+   0.6
+  ]
+ ],
+ "tempo": 1.2,
+ "qa_aceptadas": {
+  "literal_final": "Todas las palabras coinciden; solo «Y» de «¡y sale un vientico» sale con prob 0.42 (Whisper lo oye bien, con baja confianza). Los «Uy» y «Mija» alargados son actuación."
+ }
+}
